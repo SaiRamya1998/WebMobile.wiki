@@ -26,7 +26,7 @@ Html output:
 
 ***********************
 
-CSS Task:
+CSS Task:Add the notifications icon and image in the corner of the page and the recently opened tabs below the search bars of Google
 
 Css code:
 
@@ -54,6 +54,8 @@ Css Style code:
 *************************************
 
 **CSS TASK 3:**
+
+Create a 'cube shaped color grid'
 
 Css task 3 code 1:
 
