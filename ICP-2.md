@@ -1,13 +1,13 @@
-Name:Sai Ramya Chowdary Chennupati
+**Name:Sai Ramya Chowdary Chennupati**
 
 
-Class ID-8
+**Class ID-8**
 
 *************************
 
 Task-1: Webstorm&github Installatons and Creation of HTML Page about the creation of the Git repository with screenshots included as images. The page contain paragraphs, headings, unordered list, an ordered list, at least two div & span elements, at least four block and inline elements. The screenshots stored in documentation should be displayed as images.
 
-*********************
+
 
 
 Html code:
@@ -47,13 +47,13 @@ Css Style code:
 
 ![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%202/Documentation/css%20style%20code4.png?raw=true)
 
-CSS OUTPUT:
+**CSS OUTPUT:**
 
 ![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%202/Documentation/css%20output.png?raw=true)
 
 *************************************
 
-CSS TASK 3:
+**CSS TASK 3:**
 
 Css task 3 code 1:
 
@@ -63,6 +63,6 @@ Css task 3 code 2:
 
 ![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%202/Documentation/cube%20code%202.png?raw=true)
 
-CSS TASK 3 OUTPUT:
+**CSS TASK 3 OUTPUT:**
 
 ![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%202/Documentation/cube%20output.png?raw=true)
