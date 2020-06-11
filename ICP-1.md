@@ -16,5 +16,7 @@ Implementation of WebStorm :
 
 Installed WebStorm and created a project named ICP1.
 
+ICP 1/Documentation/Screen Shot 2020-06-09 at 10.48.19 PM.png
+
 
 
