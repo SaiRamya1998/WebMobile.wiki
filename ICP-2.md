@@ -51,6 +51,8 @@ CSS OUTPUT:
 
 ![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%202/Documentation/css%20output.png?raw=true)
 
+*************************************
+
 CSS TASK 3:
 
 Css task 3 code 1:
