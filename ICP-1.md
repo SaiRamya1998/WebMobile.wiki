@@ -1,4 +1,4 @@
-![](ICP 1/Documentation/Screen Shot 2020-06-09 at 10.48.45 PM.png)Name : Sai Ramya Chennupati
+Name : Sai Ramya Chennupati
 
 Id : 8 
 
@@ -19,5 +19,7 @@ Installed WebStorm and created a project named ICP1.
 ![](ICP 1/Documentation/Screen Shot 2020-06-09 at 10.48.19 PM.png)
 
 ![](ICP 1/Documentation/Screen Shot 2020-06-09 at 10.48.45 PM.png)
+
+(ICP 1/Documentation/Screen Shot 2020-06-09 at 10.48.45 PM.png)
 
 
