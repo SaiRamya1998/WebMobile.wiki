@@ -16,10 +16,40 @@ Implementation of WebStorm :
 
 Installed WebStorm and created a project named ICP1.
 
-![](ICP 1/Documentation/Screen Shot 2020-06-09 at 10.48.19 PM.png)
+![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%201/Documentation/Screen%20Shot%202020-06-09%20at%2010.48.19%20PM.png?raw=true)
 
-![](ICP 1/Documentation/Screen Shot 2020-06-09 at 10.48.45 PM.png)
 
-(ICP 1/Documentation/Screen Shot 2020-06-09 at 10.48.45 PM.png)
+Installation process of WebStorm : 
 
+
+![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%201/Documentation/Screen%20Shot%202020-06-09%20at%2010.48.45%20PM.png?raw=true)
+
+
+Setting Theme for WebStorm : 
+
+
+![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%201/Documentation/Screen%20Shot%202020-06-09%20at%2010.49.33%20PM.png?raw=true)
+
+
+
+Setting path for WebStorm: 
+
+ 
+![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%201/Documentation/Screen%20Shot%202020-06-09%20at%2010.49.59%20PM.png?raw=true)
+
+
+Creating a small web program : 
+
+
+![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%201/Documentation/Screen%20Shot%202020-06-09%20at%2011.34.30%20PM.png?raw=true)
+
+
+
+Output of the HTML Code:
+
+
+![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%201/Documentation/Screen%20Shot%202020-06-09%20at%2011.34.18%20PM.png?raw=true)
+
+
+********************************
 
