@@ -31,4 +31,14 @@
 
 ### Template File for Recipe Details
 
-![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%206/documentation/code4.jpeg) 
+![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%206/documentation/code4.jpeg)
+
+## Output:
+
+![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%206/documentation/output1.jpeg)
+
+![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%206/documentation/output2.jpeg) 
+
+![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%206/documentation/output3.jpeg)
+
+![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%206/documentation/output4.jpeg)
