@@ -3,7 +3,6 @@
 
 ## Library Management System using MEAN stack
 
-## Mongoose
 
 * Using the below code we are connecting to the MongoDB Atlas 
 
