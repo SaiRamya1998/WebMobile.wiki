@@ -4,21 +4,21 @@ Class ID: 8
 
 ****************
 
-Introduction:
+**Introduction:**
 
 This exercise is get to know about android layouts like relative ,linear etc. 
 
-Programming Tools:
+**Programming Tools:**
 
 Android Studio
 
 Android Emulator
 
-Objective:
+**Objective:**
 
 The main objective of this ICP is to design Pizza Ordering Application.
 
-Output:
+**Output:**
 
 This is the display of Pizza Order: 
 
