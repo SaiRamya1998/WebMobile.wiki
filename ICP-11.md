@@ -36,10 +36,6 @@ Taking and Saving Photo:
 
 ![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%2011/Documentation/output%204.png?raw=true)
 
-Audio Recorder:
-
-![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%2011/Documentation/output%205.png?raw=true)
-
 Storage:
 
 ![](https://github.com/SaiRamya1998/WebMobile/blob/master/ICP%2011/Documentation/output%206.png?raw=true)
